@@ -99,6 +99,6 @@ require (
 	github.com/charmbracelet/fang v1.0.0
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
-	go.etcd.io/bbolt v1.4.3
+	go.etcd.io/bbolt v1.5.0
 	k8s.io/client-go v0.36.1
 )
